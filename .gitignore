@@ -1,0 +1,35 @@
+# Sensitive database & environment configs
+config/db.php
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary / diagnostic scripts
+hash.php
+phpinfo.php
+*.bak
+
+# Logs & error outputs
+*.log
+error_log
+logs/
+
+# Dependencies & vendor directories
+/vendor/
+/node_modules/
+composer.phar
+
+# Local uploads, exports & backups
+*.sql.gz
+*.zip
+backups/
+uploads/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
